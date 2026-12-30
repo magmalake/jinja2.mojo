@@ -25,7 +25,7 @@ from jinja2.value import (
 
 def _b(s: String) -> UInt8:
     """Single-byte literal as UInt8 (avoids implicit Int->UInt8 conversions)."""
-    return UInt8(ord(s))
+    return s.as_bytes()[0]
 
 
 # ── UTF-8 helpers ─────────────────────────────────────────────────────────────

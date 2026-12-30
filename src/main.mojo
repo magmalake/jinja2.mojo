@@ -18,14 +18,14 @@ from jinja2.template import Template
 def _read_file(path: String) raises -> String:
     var f = open(path, "r")
     var data = f.read()
-    f.close()
+    f^.close()
     return data
 
 
 def _write_file(path: String, content: String) raises:
     var f = open(path, "w")
     f.write(content)
-    f.close()
+    f^.close()
 
 
 def main():
