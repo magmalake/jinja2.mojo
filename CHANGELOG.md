@@ -5,7 +5,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.0] - Unreleased
 
-The first version on [Mojo Forge](https://forge.mojolang.org), as `jinja2-mojo`.
+The first version on [Mojo Forge](https://forge.mojolang.org).
 
 ### Changed
 
