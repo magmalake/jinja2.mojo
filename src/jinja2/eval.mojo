@@ -402,7 +402,7 @@ def _membership(left: Value, right: Value) raises -> Bool:
                 return True
         return False
     if right.tag == VSTR:
-        return right.s.find(left.s) >= 0
+        return Bool(right.s.find(left.s))
     raise Error("argument of 'in' is not iterable")
 
 
